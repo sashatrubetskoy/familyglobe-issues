@@ -1,0 +1,22 @@
+name: Bug Report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you expect vs what actually happened?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: How can we see the bug?
+      placeholder: |
+        1. Go to ...
+        2. Click on ...
+        3. See error
+  - type: input
+    attributes:
+      label: Browser / device
+      placeholder: e.g. Chrome on Windows, Safari on iPhone
